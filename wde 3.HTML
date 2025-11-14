@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toy Shop E-Commerce Portal</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f5f5f5;
+    }
+
+    header {
+      background-color: #ffb703;
+      color: #fff;
+      padding: 15px 0;
+      text-align: center;
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    nav {
+      background-color: #333;
+      overflow: hidden;
+    }
+
+    nav a {
+      float: left;
+      display: block;
+      color: white;
+      text-align: center;
+      padding: 14px 20px;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      background-color: #575757;
+    }
+
+    section {
+      padding: 20px;
+    }
+
+    h2 {
+      color: #333;
+    }
+
+    .product {
+      display: inline-block;
+      background-color: white;
+      margin: 10px;
+      padding: 10px;
+      border-radius: 10px;
+      box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+      width: 200px;
+      text-align: center;
+    }
+
+    .product img {
+      width: 180px;
+      height: 150px;
+      border-radius: 8px;
+    }
+
+    form {
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+      margin-bottom: 20px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="password"] {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    input[type="submit"] {
+      background-color: #ffb703;
+      border: none;
+      padding: 10px 20px;
+      color: white;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #fb8500;
+    }
+
+    .card {
+      background-color: white;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 8px;
+      box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  🧸 Welcome to Toy Shop E-Commerce Portal
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#products">Product Items</a>
+  <a href="#registration">Register</a>
+  <a href="#login">Login</a>
+  <a href="#orders">Orders</a>
+  <a href="#wishlist">Wishlist</a>
+  <a href="#reviews">Reviews</a>
+  <a href="#customer-care">Customer Care</a>
+  <a href="#reporting">Reporting</a>
+  <a href="#contact">Contact Us</a>
+  <a href="#about">About Us</a>
+</nav>
+
+<section id="home">
+  <h2>Home</h2>
+  <p>Welcome to our online Toy Shop! Discover fun, creativity, and learning in every toy we sell!</p>
+</section>
+
+<section id="products">
+  <h2>Product Items</h2>
+  <div class="product">
+    <img src="https://www.patoys.in/cdn/shop/files/patoys-kids-ride-on-jeep-four-wheel-drive-ride-ons-44-big-size-toy-car-wn1166-527880.jpg?v=1742743454&width=416 alt="Toy Car">
+    <p><b>Toy Car</b><br>₹500</p>
+  </div>
+  <div class="product">
+    <img src="https://toyloft.in/cdn/shop/files/PrincessPrettyDollForGirls_1.jpg?v=1718356081" alt="Barbie Doll">
+    <p><b>Barbie Doll</b><br>₹750</p>
+  </div>
+  <div class="product">
+    <img src="https://m.media-amazon.com/images/I/71oLIqj59GL.jpg">
+    <p><b>Puzzle Game</b><br>₹300</p>
+  </div>
+  <div class="product">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhiQqzg6HmCxoupxZYVKH6aRC1ZbmmzU91_A&s" alt="Teddy Bear">
+    <p><b>Teddy Bear</b><br>₹450</p>
+  </div>
+</section>
+
+<section id="registration">
+  <h2>User Registration</h2>
+  <form id="regForm">
+    <label>Name:</label>
+    <input type="text" id="name" required>
+
+    <label>Email:</label>
+    <input type="email" id="email" required>
+
+    <label>Password:</label>
+    <input type="password" id="password" required>
+
+    <label>Confirm Password:</label>
+    <input type="password" id="confirmPassword" required>
+
+    <input type="submit" value="Register">
+  </form>
+</section>
+
+<section id="login">
+  <h2>User Login</h2>
+  <form id="loginForm">
+    <label>Email:</label>
+    <input type="email" id="loginEmail" required>
+
+    <label>Password:</label>
+    <input type="password" id="loginPassword" required>
+
+    <input type="submit" value="Login">
+  </form>
+</section>
+
+<section id="orders">
+  <h2>Orders List</h2>
+  <div class="card">Order #1 - Toy Car</div>
+  <div class="card">Order #2 - Barbie Doll</div>
+</section>
+
+<section id="wishlist">
+  <h2>Wishlist</h2>
+  <div class="card">Teddy Bear</div>
+  <div class="card">Puzzle Game</div>
+</section>
+
+<section id="reviews">
+  <h2>Comments & Reviews</h2>
+  <div class="card">Ravi: Excellent toys and quick delivery!</div>
+  <div class="card">Priya: Great quality and packaging!</div>
+</section>
+
+<section id="customer-care">
+  <h2>Customer Care</h2>
+  <p>📞 Contact us for help: +91 9876543210</p>
+  <p>📧 Email: support@toyshop.com</p>
+</section>
+
+<section id="reporting">
+  <h2>Reporting Options</h2>
+  <div class="card">Report a Damaged Product</div>
+  <div class="card">Report Late Delivery</div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>Email: contact@toyshop.com</p>
+  <p>Phone: +91 9876543210</p>
+</section>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>We are a trusted online toy retailer providing quality, safe, and affordable toys that bring joy to children worldwide.</p>
+</section>
+
+<script>
+  // Registration form validation
+  document.getElementById("regForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    let name = document.getElementById("name").value.trim();
+    let email = document.getElementById("email").value.trim();
+    let password = document.getElementById("password").value;
+    let confirmPassword = document.getElementById("confirmPassword").value;
+
+    if (name === "" || email === "" || password === "" || confirmPassword === "") {
+      alert("All fields are required!");
+      return;
+    }
+    if (password.length < 6) {
+      alert("Password must be at least 6 characters long!");
+      return;
+    }
+    if (password !== confirmPassword) {
+      alert("Passwords do not match!");
+      return;
+    }
+
+    alert("Registration Successful!");
+    document.getElementById("regForm").reset();
+  });
+
+  // Login form validation
+  document.getElementById("loginForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    let email = document.getElementById("loginEmail").value.trim();
+    let password = document.getElementById("loginPassword").value;
+
+    if (email === "" || password === "") {
+      alert("Please fill in all fields!");
+      return;
+    }
+    if (!email.includes("@")) {
+      alert("Enter a valid email address!");
+      return;
+    }
+
+    alert("Login Successful!");
+    document.getElementById("loginForm").reset();
+  });
+</script>
+
+</body>
+</html>
